@@ -1,7 +1,15 @@
 # zrust
 learning rust programming language with z
 
+## Sequence of Resources:
+1. [Official Docs](https://doc.rust-lang.org/book/ 'everyday 2-2.45 hours')
+2. [Error Solving](https://rustlings.rust-lang.org/ '30min - https://github.com/rust-lang/rustlings/tree/main/exercises')
+3. [NeetCode](https://neetcode.io/)
+4. [Execism](https://exercism.org/)
+5. [Zero2Production](https://www.zero2prod.com/index.html?country=Bangladesh&discount_code=SEA60 'Backend Engineering + Rust together')
+6. [Rust for Rustaceans](https://rust-for-rustaceans.com/ 'Final')
 
+*references by: [Vasilios](https://github.com/cetanu 'System Engineer at Tesla')*
 
 ### last version i use: 
 ```
