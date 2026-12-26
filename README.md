@@ -11,6 +11,9 @@ learning rust programming language with z
 
 *references by: [Vasilios](https://github.com/cetanu 'System Engineer at Tesla')*
 
+### Other resources i am following:
+- [Cargo](https://doc.rust-lang.org/cargo/)
+
 ### last version i use: 
 ```
 -- rustc 1.96.0 (ac68faa20 2026-05-25)
